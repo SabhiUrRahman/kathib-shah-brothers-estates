@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kathib by Shah Brothers Estates — Dubai Creek</title>
+  <meta name="description" content="Kathib, a residential tower on Dubai Creek. Watch it rise from an empty plot, then step inside Residence 4802. Concept project." />
+  <meta name="theme-color" content="#E9E2D5" />
+  <meta property="og:title" content="Kathib by Shah Brothers Estates" />
+  <meta property="og:description" content="A tower on Dubai Creek, shaped by the desert wind. Concept project." />
+  <meta property="og:image" content="img/og.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%230B0B0C'/%3E%3Cpath d='M9 21c4-2 10-2 14 0M9 16c4-2 10-2 14 0M9 11c4-2 10-2 14 0' stroke='%23C19A6B' stroke-width='1.6' fill='none'/%3E%3C/svg%3E" />
+</head>
+<body class="is-loading">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <span class="loader__name serif">Shah Brothers</span>
+    <span class="loader__count mono" id="loader-count">0%</span>
+  </div>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top" aria-label="Shah Brothers Estates, back to top"><span class="serif">Shah Brothers</span><span class="mono">Estates · Dubai</span></a>
+    <nav class="nav__links mono" aria-label="Sections">
+      <a href="#inside">Residence 4802</a><a href="#plan">Plan</a><a href="#prices">Prices</a><a href="#amenities">Amenities</a><a href="#location">Location</a>
+    </nav>
+    <a class="pill pill--dark" href="#register"><i class="dot"></i>Book a viewing</a>
+  </header>
+
+  <main id="main">
+    <!-- 01 The rise: scroll plays the drone film, the plot becomes Kathib -->
+    <section class="rise" id="top" aria-label="Kathib rises on an empty plot on Dubai Creek">
+      <div class="rise__pin">
+        <canvas class="rise__film" id="film" role="img" aria-label="Drone film: an empty plot on Dubai Creek, then Kathib rising floor by floor"></canvas>
+        <img class="rise__poster" id="film-poster" src="img/rise_first.webp" alt="" aria-hidden="true" />
+        <div class="rise__veil"></div>
+        <div class="rise__copy">
+          <p class="mono eyebrow"><i class="dot dot--ice"></i>Now registering · Dubai Creek</p>
+          <h1 class="rise__title serif">
+            <span class="step is-on" data-step="0">An empty plot<br /><em>on the Creek.</em></span>
+            <span class="step" data-step="1">Then, floor<br /><em>by floor…</em></span>
+            <span class="step" data-step="2">Kathib.<br /><em>Shaped by the desert wind.</em></span>
+          </h1>
+        </div>
+        <div class="rise__meter" aria-hidden="true"><span class="mono">Level</span><b class="serif" id="level">00</b><span class="mono">/ 62</span></div>
+        <div class="rise__bar">
+          <ul class="sell">
+            <li><span class="mono">From</span>AED 3.4M</li>
+            <li><span class="mono">Payment plan</span>60 / 40</li>
+            <li><span class="mono">Handover</span>Q4 2029</li>
+            <li><span class="mono">Eligible for</span>Golden Visa</li>
+          </ul>
+          <span class="mono scroll-hint">Scroll to build <i></i></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Intro -->
+    <section class="intro band" id="intro">
+      <p class="mono eyebrow">02 — Shah Brothers Estates</p>
+      <h2 class="big serif">Two brothers. One city. Thirty years of building homes that <em>belong to the desert</em>, not against it.</h2>
+      <div class="intro__row">
+        <p class="lead">Kathib is sixty-two floors of curved limestone balconies and bronze glass on the Dubai Creek waterfront. Every residence faces the water and the Downtown skyline.</p>
+        <dl class="facts">
+          <div><dt class="mono">Height</dt><dd class="serif">232 m</dd></div>
+          <div><dt class="mono">Residences</dt><dd class="serif">212</dd></div>
+          <div><dt class="mono">Handover</dt><dd class="serif">2029</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 03 Step inside: from the terrace into Residence 4802 -->
+    <section class="inside" id="inside" aria-label="Step inside Residence 4802">
+      <div class="inside__pin">
+        <img class="inside__a" src="img/terrace_golden.webp" alt="Residence 4802 from outside: the curved glass wall and terrace on level 48" />
+        <img class="inside__b" src="img/living_golden.webp" alt="The living room of Residence 4802 at golden hour, with the Creek beyond the glass" />
+        <div class="inside__veil"></div>
+        <div class="inside__copy">
+          <p class="mono eyebrow">03 — Level 48 · 186 m</p>
+          <h2 class="serif">Step inside<br /><em>Residence 4802</em></h2>
+        </div>
+        <div class="inside__note mono" id="inside-note">Scroll to walk in</div>
+      </div>
+    </section>
+
+    <!-- 04 Rooms -->
+    <section class="rooms band" id="rooms">
+      <div class="rooms__head">
+        <div><p class="mono eyebrow">04 — Inside 4802</p><h2 class="serif">Light from <em>morning to night</em></h2></div>
+        <div class="toggle" role="group" aria-label="Time of day"><button class="is-on" data-time="day">Golden hour</button><button data-time="night">Night</button></div>
+      </div>
+      <figure class="rooms__main"><img id="room-img" src="img/living_golden.webp" alt="Living room of Residence 4802" /><figcaption class="mono" id="room-cap">Living room · travertine floor · boucle sofa · Creek view</figcaption></figure>
+      <div class="rooms__views">
+        <figure><img src="img/window_day.webp" alt="Morning view over the Creek from level 48" loading="lazy" /><figcaption><span class="mono">07:00</span>Morning haze</figcaption></figure>
+        <figure><img src="img/window_golden.webp" alt="Golden hour over the Creek from level 48" loading="lazy" /><figcaption><span class="mono">18:10</span>Golden hour</figcaption></figure>
+        <figure><img src="img/window_night.webp" alt="The city lights across the Creek at night" loading="lazy" /><figcaption><span class="mono">21:30</span>Creek at night</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 05 Plan -->
+    <section class="plan band" id="plan">
+      <div class="plan__text">
+        <p class="mono eyebrow">05 — Residence 4802</p>
+        <h2 class="serif">Three bedrooms.<br /><em>One horizon.</em></h2>
+        <dl class="spec">
+          <div><dt class="mono">Interior</dt><dd>268 m²</dd></div>
+          <div><dt class="mono">Terrace</dt><dd>74 m², wraps the south face</dd></div>
+          <div><dt class="mono">Bedrooms</dt><dd>3 + study</dd></div>
+          <div><dt class="mono">Bathrooms</dt><dd>4</dd></div>
+          <div><dt class="mono">Ceiling height</dt><dd>3.2 m</dd></div>
+          <div><dt class="mono">Views</dt><dd>Creek, Downtown skyline</dd></div>
+        </dl>
+      </div>
+      <figure class="plan__fig">
+        <svg id="plan-svg" viewBox="0 0 900 640" role="img" aria-labelledby="plan-title"><title id="plan-title">Plan of level 48. Residence 4802 is the south half: master suite, living and dining, kitchen, bedrooms 2 and 3, with a wrap-around terrace.</title></svg>
+        <figcaption class="mono">Level 48 · North ↑ <span>Hover a room</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- 06 Prices + payment plan -->
+    <section class="prices band" id="prices">
+      <p class="mono eyebrow">06 — Residences and prices</p>
+      <h2 class="serif">Choose your floor</h2>
+      <div class="cards" tabindex="0" aria-label="Residence types">
+        <article class="card"><span class="mono">Levels 04–11</span><h3 class="serif">Garden residence</h3><p>2 bedrooms · 164 m²</p><strong>From AED 3.4M</strong></article>
+        <article class="card"><span class="mono">Levels 12–30</span><h3 class="serif">Residence</h3><p>2 bedrooms · 148 m²</p><strong>From AED 3.6M</strong></article>
+        <article class="card"><span class="mono">Levels 31–47</span><h3 class="serif">Residence</h3><p>3 bedrooms · 236 m²</p><strong>From AED 5.9M</strong></article>
+        <article class="card card--dark"><span class="mono">Levels 48–57</span><h3 class="serif">Sky residence</h3><p>3 bedrooms + study · 268 m²</p><strong>From AED 8.2M</strong></article>
+        <article class="card"><span class="mono">Levels 58–59</span><h3 class="serif">Penthouse</h3><p>4 bedrooms · 610 m²</p><strong>On request</strong></article>
+      </div>
+      <div class="plan-pay">
+        <div class="plan-pay__item"><b class="serif">20%</b><span>On booking</span></div>
+        <div class="plan-pay__item"><b class="serif">40%</b><span>During construction, in 8 instalments</span></div>
+        <div class="plan-pay__item"><b class="serif">40%</b><span>On handover, Q4 2029</span></div>
+        <div class="plan-pay__note"><span class="mono">Golden Visa</span><p>Residences from AED 2M qualify their owners to apply for the UAE ten-year Golden Visa.</p></div>
+      </div>
+      <p class="fine">Concept project: prices and payment plan are illustrative.</p>
+    </section>
+
+    <!-- 07 Amenities -->
+    <section class="amenities band band--dark" id="amenities">
+      <p class="mono eyebrow">07 — Amenities</p>
+      <h2 class="serif">Life <em>above the Creek</em></h2>
+      <ol class="amen">
+        <li><span class="mono">L61</span><b class="serif">Sky pool</b><p>An infinity edge facing the Creek, 228 m up.</p></li>
+        <li><span class="mono">L60</span><b class="serif">Majlis lounge</b><p>A residents’ majlis for evenings and guests.</p></li>
+        <li><span class="mono">L04</span><b class="serif">Desert garden</b><p>Native shrubs, shade trees and quiet paths.</p></li>
+        <li><span class="mono">L02</span><b class="serif">Private cinema</b><p>Twelve seats, bookable for residents.</p></li>
+        <li><span class="mono">L01</span><b class="serif">Spa and hammam</b><p>Steam, cold plunge and treatment rooms.</p></li>
+      </ol>
+    </section>
+
+    <!-- 08 Location -->
+    <section class="location band" id="location">
+      <div>
+        <p class="mono eyebrow">08 — Location</p>
+        <h2 class="serif">On the water,<br />in the middle of everything</h2>
+        <ul class="drive">
+          <li><span>Al Fahidi</span><span class="mono">6 min</span></li>
+          <li><span>Ras Al Khor reserve</span><span class="mono">4 min</span></li>
+          <li><span>DXB airport</span><span class="mono">9 min</span></li>
+          <li><span>Downtown Dubai</span><span class="mono">12 min</span></li>
+          <li><span>Dubai Mall</span><span class="mono">14 min</span></li>
+        </ul>
+      </div>
+      <figure class="map"><img src="img/rise_last.webp" alt="Kathib on the Creek waterfront, with the Downtown skyline beyond" loading="lazy" /></figure>
+    </section>
+
+    <!-- 09 Register -->
+    <section class="register band" id="register">
+      <div>
+        <p class="mono eyebrow">09 — Register</p>
+        <h2 class="big serif">Be the first<br /><em>to see 4802</em></h2>
+        <p class="lead">Private viewings at the Creek sales gallery, or a live video tour from anywhere. We reply within one working day.</p>
+      </div>
+      <form class="form" id="form-register" novalidate>
+        <label class="field"><span class="mono">Full name</span><input name="name" autocomplete="name" required placeholder="Ayesha Rahman" /><em class="err" aria-live="polite"></em></label>
+        <label class="field"><span class="mono">Email</span><input name="email" type="email" autocomplete="email" required placeholder="ayesha@example.com" /><em class="err" aria-live="polite"></em></label>
+        <label class="field"><span class="mono">Phone or WhatsApp</span><input name="phone" type="tel" autocomplete="tel" placeholder="+971 50 000 0000" /></label>
+        <label class="field"><span class="mono">Interested in</span><select name="type"><option>Sky residence · 3 bedrooms + study</option><option>Penthouse · 4 bedrooms</option><option>Residence · 2–3 bedrooms</option><option>Garden residence</option></select></label>
+        <button class="pill pill--dark pill--big" type="submit">Book a private viewing →</button>
+        <p class="fine" id="form-note">Concept project: this form does not send or store anything.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__word serif">Shah Brothers <em>Estates</em></p>
+    <div class="footer__row">
+      <p>Creek sales gallery, Dubai · hello@shahbrothers.example · +971 4 000 0000</p>
+      <p class="mono">Concept project. Shah Brothers Estates and Kathib are fictional. © 2026</p>
+    </div>
+  </footer>
+
+  <a class="wa pill" href="#register" aria-label="Chat on WhatsApp"><i class="dot"></i><span>WhatsApp us</span></a>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
